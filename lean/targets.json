@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-060859-11B5-DimitrovCubicQuintupleUnequal",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7b81f73b1cb25d0fe51a1a94f65bb09384e38a7f78987b06750685bdb232e3c7",
+      "source": {
+        "revision": "25c88e40cf85faf8ad51ecea034fe01ca5795755",
+        "path": "README.md",
+        "sha256": "463cee76a63c91d371821d48eb3c97aa54777f2e9db41a6c7166bcf840a79150",
+        "authors": [
+          "S. I. Dimitrov"
+        ],
+        "locator": "S. I. Dimitrov, OEIS A394653, revision fifty-one, question in line four with the product and ordering in line three.",
+        "prior_credit": "S. I. Dimitrov posed the question in June 2026. His earlier work on quintuples used the cube of the divisor sum."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an admissible quintuple $(x,y,z,t,w)$ for which $x,y,z$ are not all equal? Equivalently, can $x<z$ hold? This allows $x=y<z$ or $x<y=z$ as well as $x<y<z$.",
+          "title": "Can the first three entries of a Dimitrov cubic quintuple fail to coincide?",
+          "value": "A single example with just two equal entries among the first three would suffice. A negative answer would force all three to coincide in every admissible quintuple."
+        },
+        "zh": {
+          "statement": "是否存在合格五元组 $(x,y,z,t,w)$，使得 $x,y,z$ 不全相等？等价地，能否有 $x<z$？这里允许 $x=y<z$、$x<y=z$ 或 $x<y<z$。",
+          "title": "Dimitrov 立方五元组的前三个数能否不全相等",
+          "value": "前三项中恰有两项相等的一个例子就足以肯定回答原问。若答案是否定的，所有合格五元组的前三项都必须相等。"
+        }
+      }
+    }
+  }
 }
