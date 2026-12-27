@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "7b81f73b1cb25d0fe51a1a94f65bb09384e38a7f78987b06750685bdb232e3c7",
-      "source": {
-        "revision": "25c88e40cf85faf8ad51ecea034fe01ca5795755",
-        "path": "README.md",
-        "sha256": "463cee76a63c91d371821d48eb3c97aa54777f2e9db41a6c7166bcf840a79150",
-        "authors": [
-          "S. I. Dimitrov"
-        ],
-        "locator": "S. I. Dimitrov, OEIS A394653, revision fifty-one, question in line four with the product and ordering in line three.",
-        "prior_credit": "S. I. Dimitrov posed the question in June 2026. His earlier work on quintuples used the cube of the divisor sum."
-      },
       "reading": {
         "en": {
           "statement": "Does there exist an admissible quintuple $(x,y,z,t,w)$ for which $x,y,z$ are not all equal? Equivalently, can $x<z$ hold? This allows $x=y<z$ or $x<y=z$ as well as $x<y<z$.",
@@ -35,7 +23,43 @@
           "title": "Dimitrov 立方五元组的前三个数能否不全相等",
           "value": "前三项中恰有两项相等的一个例子就足以肯定回答原问。若答案是否定的，所有合格五元组的前三项都必须相等。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Only three coincident leading entries are excluded. Two may coincide. The final pair may coincide, and no ordering between the two groups or upper bound is imposed.",
+        "correspondence": {
+          "conclusion": "At least one admissible quintuple has first three entries that do not all coincide.",
+          "correspondence": "Negating the conjunction allows each possible pattern of equality of two numbers. The chain compares each adjacent product and finally the sum of all five cubes. Division in the integer formula for psi is exact because the product of the distinct prime factors divides the positive input.",
+          "definitions": "All variables are natural numbers with explicit positivity and order constraints. The divisor sum uses positive divisors. The totient counts coprime residues. Dedekind psi divides the input by the product of its distinct prime divisors before multiplying by the product of their successors.",
+          "hypotheses": "For a positive integer $n$, let $\\sigma(n)$ be its sum of positive divisors, $\\varphi(n)$ its Euler totient and $\\psi(n)=n\\prod_{p\\mid n}(1+1/p)$ its Dedekind psi function. The product is over distinct prime divisors, with empty product one. Put $F(n)=\\sigma(n)\\psi(n)\\varphi(n)^2$. A quintuple of positive integers $(x,y,z,t,w)$ is admissible when\n$$x\\le y\\le z,\\qquad t\\le w,\\qquad F(x)=F(y)=F(z)=x^3+y^3+z^3+t^3+w^3.$$",
+          "reviewer": "site-review-5R68mdp2-TCbYwD7brtwnLyZLyoY7M55YmA1t0HAp3M",
+          "scope": "Only three coincident leading entries are excluded. Two may coincide. The final pair may coincide, and no ordering between the two groups or upper bound is imposed.",
+          "source_statement": "Does there exist an admissible quintuple $(x,y,z,t,w)$ for which $x,y,z$ are not all equal? Equivalently, can $x<z$ hold? This allows $x=y<z$ or $x<y=z$ as well as $x<y<z$."
+        },
+        "dependencies": "Natural numbers, positive divisors, prime divisors, totients, finite sums and products, powers, order and lists.",
+        "domains": "All variables are natural numbers with explicit positivity and order constraints. The divisor sum uses positive divisors. The totient counts coprime residues. Dedekind psi divides the input by the product of its distinct prime divisors before multiplying by the product of their successors.",
+        "evidence": {
+          "audit_sha256": "c2234b7e6874d5d0218606029217e2b9c799bd5dd87fdcd6715d22ebe28a6ee4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d304f56ca06e438a1b0f0e14c4b8d151bbe8ecb25c50bd231104182862bea32b"
+        },
+        "nonvacuity": "The printed examples satisfy the underlying predicate. None satisfies the extra condition. An affirmative answer requires an actual witness.",
+        "preparer": "site-publication-25c88e40cf85faf8ad51ecea034fe01ca5795755",
+        "reviewer": "site-review-5R68mdp2-TCbYwD7brtwnLyZLyoY7M55YmA1t0HAp3M",
+        "source_sha256": "463cee76a63c91d371821d48eb3c97aa54777f2e9db41a6c7166bcf840a79150",
+        "target_digest": "7b81f73b1cb25d0fe51a1a94f65bb09384e38a7f78987b06750685bdb232e3c7"
+      },
+      "source": {
+        "authors": [
+          "S. I. Dimitrov"
+        ],
+        "locator": "S. I. Dimitrov, OEIS A394653, revision fifty-one, question in line four with the product and ordering in line three.",
+        "path": "README.md",
+        "prior_credit": "S. I. Dimitrov posed the question in June 2026. His earlier work on quintuples used the cube of the divisor sum.",
+        "revision": "25c88e40cf85faf8ad51ecea034fe01ca5795755",
+        "sha256": "463cee76a63c91d371821d48eb3c97aa54777f2e9db41a6c7166bcf840a79150"
+      },
+      "state": "ready",
+      "target_digest": "7b81f73b1cb25d0fe51a1a94f65bb09384e38a7f78987b06750685bdb232e3c7"
     }
   }
 }
